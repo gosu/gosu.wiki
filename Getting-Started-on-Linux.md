@@ -53,7 +53,18 @@ sudo dnf install --assumeyes ruby-devel rubygems
 # Install Gosu
 gem install gosu
 ```
+## Mageia Linux (last tested 2019-11-27 with Gosu 0.14.5)
 
+```bash
+# Gosu's dependencies for both C++ and Ruby.
+su
+dnf install ruby ruby-devel g++ gcc
+lib64sdl2.0_0 lib64mpg123-devel  lib64mesavulkan-devel lib64mesagl1-devel lib64sndfile-devel
+lib64openal-devel mpg123-openal lib64sdl2.0-devel lib64fontconfig-devel
+exit
+# To install Gosu
+gem install gosu
+```
 ## Gentoo Linux (last tested 2017-11-14 with Gosu 0.12.1)
 
 ```bash
