@@ -30,7 +30,7 @@ See [this forum thread](http://www.libgosu.org/cgi-bin/mwf/topic_show.pl?tid=113
 
 Please see [this post on the Gosu forum](https://www.libgosu.org/cgi-bin/mwf/topic_show.pl?pid=8476#pid8476) if you run into trouble installing Gosu or anything else that uses OpenGL.
 
-## Arch Linux/Manjaro (last tested on 2016-04-26 with Gosu 0.12.0)
+## Arch Linux/Manjaro (last tested on 2020-11-15 with Gosu 0.15.2)
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby
