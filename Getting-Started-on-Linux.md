@@ -120,21 +120,6 @@ sudo make install
 
 ## Using Gosu in C++ with CMake
 
-Have a look at the examples. The example `CMakeLists.txt` are short, commented and straightforward, and can be used as a starting point for your own Gosu C++ games:
+Have a look at the examples. The example `CMakeLists.txt` files are short, commented and straightforward, and can be used as a starting point for your own Gosu C++ games:
 
 https://github.com/gosu/gosu/blob/master/examples/Tutorial/CMakeLists.txt
-
-## Using Gosu in C++ without CMake
-
-(The following assumes that you have installed Gosu system-wide. Note: This hasn't been tested in a while.)
-
-You have to compile with `` `pkg-config --cflags gosu` `` and `` `pkg-config --libs gosu` ``, so a simple Makefile could look like this:
-
-```make
-OBJS = main.o player.o
-CXXFLAGS += `pkg-config --cflags gosu`
-LIBS = `pkg-config --libs gosu`
-
-myGame: $(OBJS)
-        g++ -o myGame $(OBJS) libgosu.a $(LIBS)
-```
