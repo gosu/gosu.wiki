@@ -102,21 +102,10 @@ mkdir -p build
 cd build
 cmake ..
 make
-```
-
-If you are using Debian/Ubuntu, you can use this to install Gosu:
-
-```bash
-cd ..
-./create_deb_package.sh
-sudo dpkg -i libgosu-dev-0.10.7-Linux.deb
-```
-
-On all other systems you can use this to install Gosu - but be aware, there is no uninstall target. Run it inside `build`, after running `make`.  Warning:  This puts the object files in a different spot on the system and can cause problems when building a Gosu-based project with the `-lgosu` option passed to g++.
-
-```bash
 sudo make install
 ```
+
+There is no uninstall target, so if you want to clean up you will need to manually delete the files listed by `make install`.
 
 ## Using Gosu in C++ with CMake
 
