@@ -6,14 +6,14 @@ Please help us keep this information up-to-date! :)
 
 To install and use Gosu on Linux, you need the following packages (the names will be slightly different in every distribution):
 
-`libsdl2-dev`, `libgl1-mesa-dev`, `libopenal-dev`, `libsndfile-dev`, `libmpg123-dev`, `libgmp-dev`, `libfontconfig1-dev`
+`libsdl2-dev`, `libgl1-mesa-dev`, `libopenal-dev`, `libgmp-dev`, `libfontconfig1-dev`
 
 ## Ubuntu (last tested on Ubuntu 18.04 with Gosu 0.14.5) / Linux Mint (last tested on Linux Mint 17.3) / elementary OS
 
 ```bash
 # Dependencies for both C++ and Ruby
 sudo apt-get install build-essential libsdl2-dev libgl1-mesa-dev libopenal-dev \
-                     libsndfile-dev libmpg123-dev libgmp-dev libfontconfig1-dev
+                     libgmp-dev libfontconfig1-dev
 
 # To install Ruby itself - if you are using rvm or rbenv, please skip this step
 sudo apt-get install ruby-dev
@@ -34,7 +34,7 @@ Please see [this post on the Gosu forum](https://www.libgosu.org/cgi-bin/mwf/top
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby
-sudo pacman -S openal pango sdl2 sdl2_ttf libsndfile pkg-config mpg123
+sudo pacman -S openal pango sdl2 sdl2_ttf pkg-config
 
 # To install Ruby
 sudo pacman -S ruby
@@ -45,7 +45,7 @@ sudo pacman -S ruby
 ```bash
 # Gosu's dependencies for both C++ and Ruby
 sudo dnf groupinstall --assumeyes "Development Tools"
-sudo dnf install --assumeyes mpg123-devel mesa-libGL-devel openal-devel libsndfile-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel
+sudo dnf install --assumeyes mesa-libGL-devel openal-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel
 
 # To install Ruby
 sudo dnf install --assumeyes ruby-devel rubygems
@@ -53,24 +53,26 @@ sudo dnf install --assumeyes ruby-devel rubygems
 # Install Gosu
 gem install gosu
 ```
+
 ## Mageia Linux (last tested 2019-11-27 with Gosu 0.14.5)
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby.
 su
 dnf install ruby ruby-devel g++ gcc
-lib64sdl2.0_0 lib64mpg123-devel  lib64mesavulkan-devel lib64mesagl1-devel lib64sndfile-devel
-lib64openal-devel mpg123-openal lib64sdl2.0-devel lib64fontconfig-devel
+lib64sdl2.0_0 lib64mesavulkan-devel lib64mesagl1-devel
+lib64openal-devel lib64sdl2.0-devel lib64fontconfig-devel
 exit
 # To install Gosu
 gem install gosu
 ```
+
 ## Gentoo Linux (last tested 2017-11-14 with Gosu 0.12.1)
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby.
 # Ensure you have the 'opengl' USE flag set globally or at least for media-libs/libsdl2.
-sudo emerge -av media-libs/mesa media-libs/openal media-libs/libsndfile media-sound/mpg123
+sudo emerge -av media-libs/mesa media-libs/openal
 
 # To install Ruby
 sudo emerge -av dev-lang/ruby
@@ -84,7 +86,7 @@ sudo zypper install --type pattern devel_basis
 # Add the 'games' repository for libfreeimage-devel
 sudo zypper addrepo http://download.opensuse.org/repositories/games/openSUSE_12.1/ opensuse-games
 # Gosu's dependencies for both C++ and Ruby
-sudo zypper install libSDL2-devel libsndfile-devel openal-soft-devel
+sudo zypper install libSDL2-devel openal-soft-devel
 
 # To install the Ruby headers
 sudo zypper install ruby-devel
