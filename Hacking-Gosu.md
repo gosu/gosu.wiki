@@ -5,7 +5,7 @@
 ### C++ and Ruby
 
 Gosu is implemented as a layer of C++/Objective-C on top of the SDL 2 library and operating system APIs.
-The C++ source code lives in [`src/`](https://github.com/gosu/gosu/tree/master/src), the headers in [`Gosu/`](https://github.com/gosu/gosu/tree/master/Gosu).
+The C++ source code lives in [`src/`](https://github.com/gosu/gosu/tree/master/src), the headers in [`include/`](https://github.com/gosu/gosu/tree/master/include).
 
 Gosu is made available to Ruby using [SWIG (Simplified Wrapper and Interface Generator)](http://www.swig.org/). See the `swig` task in the [Rakefile](https://github.com/gosu/gosu/blob/master/Rakefile) for the full command line, and note that the generated file needs additional patching to work.
 
@@ -38,6 +38,10 @@ rake test # for example Gosu's own test suite
 # Then uninstall this development version of Gosu:
 gem uninstall gosu -v 9.9.9
 ```
+
+### CLion (C++)
+
+Gosu has a CMake setup that works on macOS and Linux, and if you open the repository in CLion, you should immediately see test and example targets to run.
 
 ### Xcode & local CocoaPod (C++)
 
