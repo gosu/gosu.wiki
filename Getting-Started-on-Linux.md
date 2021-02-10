@@ -40,12 +40,12 @@ sudo pacman -S openal pango sdl2 sdl2_ttf pkg-config
 sudo pacman -S ruby
 ```
 
-## Fedora (last tested on Fedora 30 with Gosu 0.14.5)
+## Fedora (last tested on Fedora 33 with Gosu 0.15.2)
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby
 sudo dnf groupinstall --assumeyes "Development Tools"
-sudo dnf install --assumeyes mesa-libGL-devel openal-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel
+sudo dnf install --assumeyes mesa-libGL-devel openal-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel mpg123-devel libsndfile-devel
 
 # To install Ruby
 sudo dnf install --assumeyes ruby-devel rubygems
