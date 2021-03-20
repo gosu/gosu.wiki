@@ -17,7 +17,6 @@ Beware: These translations are sometimes **outdated**. It is best to read them s
 
 * [*French* mirror/translation of the old Google Code page, provided by Damien Gouteux][tutorial.fr]
 * [*Traditional Chinese* translation by poga][tutorial.zh]
-* [*Spanish* translation by ladybenko][tutorial.es]
 * [*Japanese* translation by myokoym][tutorial.ja]
 * [*Portuguese* translation by alanwillms][tutorial.pt]
 
@@ -34,7 +33,6 @@ Since Ruby is not a compiled language, it may not be obvious how to release game
 
 There are many games you can take a look at in the [Gosu Showcase board][showcase], and even more useful libraries to use with Gosu in the [Extending Gosu board][extend]!
 
-[tutorial.es]: http://cafeina.ladybenko.net/?p=485 "Gosu Tutorial - Spanish"
 [tutorial.fr]: http://code.google.com/p/gosu-fr/ "Gosu Tutorial - French"
 [tutorial.zh]: http://devpoga.wordpress.com/2008/05/28/ruby_gosu_tutorial/ "Gosu Tutorial - Traditional Chinese"
 [tutorial.ja]: https://gist.github.com/myokoym/7148859 "Gosu Tutorial - Japanese"
