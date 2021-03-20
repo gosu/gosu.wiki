@@ -1,26 +1,11 @@
 # Getting Started on Windows
-## Creating a new Gosu game (Ruby)
 
-Getting started with Ruby is very easy. Any Ruby version will work, either the Ruby Installer ones or the minimal builds from ruby-lang.org. In any case you will need RubyGems which comes with either version. Install Gosu:
+## Installing Ruby/Gosu on Windows
+
+Getting started with Ruby is very easy if you install Ruby from the [Ruby Installer page](https://rubyinstaller.org) and install the DevKit. Install Gosu:
 
 ```
 gem install gosu
-```
-
-Then create a new file and try to run it:
-
-```ruby
-require 'gosu'
-
-class MyWindow < Gosu::Window
-  def initialize
-    super 640, 480
-    self.caption = 'Hello World!'
-  end
-end
-
-window = MyWindow.new
-window.show
 ```
 
 You can work your way from here using the [[Ruby Tutorial]] if you want, or you can check out Gosu's own example games:
@@ -30,39 +15,17 @@ gem install gosu-examples
 gosu-examples
 ```
 
-## Gosu for C++ with MinGW
+## If you are using WSL (the Windows Subsystem for Linux)...
 
-See this separate guide: [[Compiling in Windows using MinGW]]
+...see the notes in [this issue](https://github.com/gosu/gosu/issues/554).
 
-## Setting up Visual C++ 2015
+## Setting up Visual C++
 
 Download and extract the latest version of Gosu for Windows from the [releases page](https://github.com/gosu/gosu/releases).
 
-The ZIP archive includes everything that is necessary for *using* Gosu (*compiling* Gosu requires a few more header files).
+There is a Visual C++ project under `windows/Gosu.sln` that will build Gosu itself, but also includes the [[C++ Tutorial]] game that you can run to verify that Gosu works.
 
-Now we need to let Visual C++ know where to find Gosu. First, change into "Expert Mode":
-
-[[msvc10-expert.jpg|alt=MSVC++ 2010 "Expert Settings" menu]]
-
-The "Property Manager" pane will appear behind the file list.
-
-Then create a project as shown in the section below before continuing here. Unfold your project in the Property Manager:
-
-[[msvc10-propsheet.png|alt=MSVC++ 2010 Property Manager]]
-
-Click the Microsoft.Cpp.Win32.User entry, which contain, among others, the VC directories.
-
-[[msvc10-directories.png|alt=MSVC++ 2010 directories]]
-
-Here you can add the directory in which you have extracted Gosu as a header path, and the "lib" and directory as a library path:
-
-[[msvc10-include.png|alt=MSVC++ 2010 include directories]]
-
-Now you can go back and do the same for Microsoft.Cpp.x64.User, except this time you will need to add Gosu's "lib64" directory.
-
-*Don't forget to save* your changes to the properties by clicking the floppy disk icon.
-
-## Create a new Gosu game with Visual C++ 2015
+## Create a new Gosu game with Visual C++
 
 Click File/New/Project and select 'Win32 project', then give it a name and in the application settings choose 'Empty project'.
 
@@ -81,3 +44,7 @@ To ensure that your EXE file can find SDL2.dll and your images and sound files, 
 [[msvc_6_outputdir.png|alt=MSVC++ output directory]]
 
 Once you have everything set up, you can follow the [[C++ Tutorial]] to learn about Gosu.
+
+## Gosu for C++ with MinGW
+
+See this separate guide: [[Compiling in Windows using MinGW]]
