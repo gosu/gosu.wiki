@@ -25,7 +25,7 @@
   * [Gosu Showcase][showcase] - Show off your projects.
   * [Extending Gosu][extending] - Libraries that play nicely with Gosu.
   * [reddit: r/gosu][reddit]
-[github]: https://github.com/MLX15
+
 [web]: https://www.libgosu.org/
 [boards]: https://www.libgosu.org/cgi-bin/mwf/forum.pl
 [exchange]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=3
