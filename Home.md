@@ -39,6 +39,6 @@ There are many games you can take a look at in the [Gosu Showcase board][showcas
 [tutorial.pt]: https://github.com/alanwillms/tutoriais-gosu/blob/master/Tutorial-Ruby.md "Gosu Tutorial - Portuguese"
 
 [doxygen]: http://www.libgosu.org/cpp/ "Gosu C++ Reference"
-[rdoc]: http://www.rubydoc.info/github/gosu/gosu/ "Ruby/Gosu Reference"
+[rdoc]: https://www.rubydoc.info/gems/gosu/ "Ruby/Gosu Reference"
 [showcase]: http://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=2 "Gosu Showcase Board"
 [extend]: http://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=4 "Extending Gosu Board"
