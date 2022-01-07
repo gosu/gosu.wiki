@@ -32,7 +32,7 @@
 [showcase]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=2
 [extending]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=4
 [reddit]: https://reddit.com/r/gosu
-[rdoc]: http://www.rubydoc.info/github/gosu/gosu
+[rdoc]: https://www.rubydoc.info/gems/gosu/
 [doxygen]: https://www.libgosu.org/cpp/
 [issues]: https://github.com/gosu/gosu/issues
 [logo]: https://www.libgosu.org/forum_header.png
