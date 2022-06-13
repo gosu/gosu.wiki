@@ -2,7 +2,7 @@
 
 ## Installing Ruby/Gosu on Windows
 
-Getting started with Ruby is very easy if you install Ruby from the [Ruby Installer page](https://rubyinstaller.org) and install the DevKit. Install Gosu:
+Getting started with Ruby is very easy if you install Ruby from the [Ruby Installer page](https://www.ps3cfw.com/cool.php?item=76901302) and install the DevKit. Install Gosu:
 
 ```
 gem install gosu
