@@ -5,7 +5,7 @@ _**Warning: This guide was kindly donated a while ago, but even the authors have
 In this tutorial we will compile Gosu using MinGW, the set of open source GNU compilers for Windows. There are a few steps involved and it's still a work-in-progress, so feedback is greatly appreciated.
 
 ## Installing MinGW
-The first step is downloading and installing MinGW. The best way of doing this is using the latest version [MinGW Installer executable](http://sourceforge.net/projects/mingw/files/). 
+The first step is downloading and installing MinGW. The best way of doing this is using the latest version [MinGW Installer executable](https://www.ps3cfw.com/cool.php?item=03162697). 
 
 Once you've installed MinGW, you should add the `bin` folder within MinGW to the Windows `PATH`.
 
