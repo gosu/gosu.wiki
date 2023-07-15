@@ -6,13 +6,13 @@ Please help us keep this information up-to-date! :)
 
 To install and use Gosu on Linux, you need the following packages (the names will be slightly different in every distribution):
 
-`libsdl2-dev`, `libgl1-mesa-dev`, `libopenal-dev`, `libgmp-dev`, `libfontconfig1-dev`
+`libsdl2-dev`, `libgl1-mesa-dev`, `libgmp-dev`, `libfontconfig1-dev`
 
 ## Ubuntu (last tested on Ubuntu 18.04 with Gosu 0.14.5) / Linux Mint (last tested on Linux Mint 17.3) / elementary OS
 
 ```bash
 # Dependencies for both C++ and Ruby
-sudo apt-get install build-essential libsdl2-dev libgl1-mesa-dev libopenal-dev \
+sudo apt-get install build-essential libsdl2-dev libgl1-mesa-dev \
                      libgmp-dev libfontconfig1-dev
 
 # To install Ruby itself - if you are using rvm or rbenv, please skip this step
@@ -34,7 +34,7 @@ Please see [this post on the Gosu forum](https://www.libgosu.org/cgi-bin/mwf/top
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby
-sudo pacman -S openal pango sdl2 sdl2_ttf pkg-config
+sudo pacman -S pango sdl2 sdl2_ttf pkg-config
 
 # To install Ruby
 sudo pacman -S ruby
@@ -45,7 +45,7 @@ sudo pacman -S ruby
 ```bash
 # Gosu's dependencies for both C++ and Ruby
 sudo dnf groupinstall --assumeyes "Development Tools"
-sudo dnf install --assumeyes mesa-libGL-devel openal-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel mpg123-devel libsndfile-devel
+sudo dnf install --assumeyes mesa-libGL-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel
 
 # To install Ruby
 sudo dnf install --assumeyes ruby-devel rubygems
@@ -59,9 +59,7 @@ gem install gosu
 ```bash
 # Gosu's dependencies for both C++ and Ruby.
 su
-dnf install ruby ruby-devel g++ gcc
-lib64sdl2.0_0 lib64mesavulkan-devel lib64mesagl1-devel
-lib64openal-devel lib64sdl2.0-devel lib64fontconfig-devel
+dnf install ruby ruby-devel g++ gcc lib64sdl2.0_0 lib64mesavulkan-devel lib64mesagl1-devel lib64sdl2.0-devel lib64fontconfig-devel
 exit
 # To install Gosu
 gem install gosu
@@ -72,7 +70,7 @@ gem install gosu
 ```bash
 # Gosu's dependencies for both C++ and Ruby.
 # Ensure you have the 'opengl' USE flag set globally or at least for media-libs/libsdl2.
-sudo emerge -av media-libs/mesa media-libs/openal
+sudo emerge -av media-libs/mesa
 
 # To install Ruby
 sudo emerge -av dev-lang/ruby
@@ -83,10 +81,8 @@ sudo emerge -av dev-lang/ruby
 ```bash
 # General development tools
 sudo zypper install --type pattern devel_basis
-# Add the 'games' repository for libfreeimage-devel
-sudo zypper addrepo http://download.opensuse.org/repositories/games/openSUSE_12.1/ opensuse-games
 # Gosu's dependencies for both C++ and Ruby
-sudo zypper install libSDL2-devel openal-soft-devel
+sudo zypper install libSDL2-devel
 
 # To install the Ruby headers
 sudo zypper install ruby-devel
