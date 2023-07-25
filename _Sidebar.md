@@ -24,14 +24,12 @@
   * [Gosu Exchange][exchange] - Questions? Ask them here.
   * [Gosu Showcase][showcase] - Show off your projects.
   * [Extending Gosu][extending] - Libraries that play nicely with Gosu.
-  * [reddit: r/gosu][reddit]
 
 [web]: https://www.libgosu.org/
 [boards]: https://www.libgosu.org/cgi-bin/mwf/forum.pl
 [exchange]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=3
 [showcase]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=2
 [extending]: https://www.libgosu.org/cgi-bin/mwf/board_show.pl?bid=4
-[reddit]: https://reddit.com/r/gosu
 [rdoc]: https://www.rubydoc.info/gems/gosu/
 [doxygen]: https://www.libgosu.org/cpp/
 [issues]: https://github.com/gosu/gosu/issues
