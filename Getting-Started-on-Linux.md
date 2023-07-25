@@ -8,7 +8,7 @@ To install and use Gosu on Linux, you need the following packages (the names wil
 
 `libsdl2-dev`, `libgl1-mesa-dev`, `libgmp-dev`, `libfontconfig1-dev`
 
-## Ubuntu (last tested on Ubuntu 18.04 with Gosu 0.14.5) / Linux Mint (last tested on Linux Mint 17.3) / elementary OS
+## Ubuntu (last tested on Ubuntu 22.04 with Gosu 1.4.6) / Linux Mint (last tested on Linux Mint 17.3) / elementary OS / Pop!_OS
 
 ```bash
 # Dependencies for both C++ and Ruby
