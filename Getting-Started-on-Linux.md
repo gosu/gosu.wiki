@@ -44,7 +44,7 @@ sudo pacman -S ruby
 
 ```bash
 # Gosu's dependencies for both C++ and Ruby
-sudo dnf groupinstall --assumeyes "Development Tools"
+sudo dnf group install --assumeyes "development-tools"
 sudo dnf install --assumeyes mesa-libGL-devel gcc-c++ redhat-rpm-config SDL2-devel fontconfig-devel
 
 # To install Ruby
