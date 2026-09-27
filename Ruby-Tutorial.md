@@ -130,7 +130,7 @@ To explain:
 
   * `Player#accelerate` makes use of the `offset_x`/`offset_y` functions, which are similar to the mathematical sin/cos functions. If something moved 100 pixels per frame at an angle of 30°, it would move by `offset_x(30, 100)` (=50) pixels horizontally, and by `offset_y(30, 100)` (=-86.6) pixels vertically each frame.
   * When loading BMP images files, Gosu replaces `#ff00ff` (fuchsia/magenta/magic pink) with transparent pixels.
-  * Note that `draw_rot` puts the *center* of the image at (x, y) - *not* the upper left corner as `Image#draw` does. See the [RDoc]() for the full list of arguments to `draw` and `draw_rot`.
+  * Note that `draw_rot` puts the *center* of the image at (x, y) - *not* the upper left corner as `Image#draw` does. See the [RDoc](https://www.rubydoc.info/gems/gosu/Gosu/Image) for the full list of arguments to `draw` and `draw_rot`.
   * The player is drawn at z=1, i.e. over the background which is drawn with z=0. We'll replace these magic numbers with something better later.
 
 #### 2.2 Using our Player class
